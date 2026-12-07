@@ -85,7 +85,7 @@ flowchart LR
 
 ## 7. Responsible AI design
 
-These rules are covered in more detail in the README:
+These rules are summarised in the README under "AI narratives and responsible use":
 
 - Only aggregate statistics are sent, and the user can view the exact JSON first.
 - The prompt forbids causal claims, requires caveats, and fixes how percentages and pass rates are described.
@@ -94,7 +94,7 @@ These rules are covered in more detail in the README:
 
 ## 8. Styling
 
-The look comes from CSS variables (design tokens) in `src/app/globals.css`, mapped to Tailwind colours through `@theme inline`. Components use token classes such as `bg-card`, `text-muted-foreground` and `bg-chart-2`, and charts use `var(--chart-1)` and similar, so one set of values drives both themes. See "Design system" in the README.
+The look comes from CSS variables (design tokens) in `src/app/globals.css`, mapped to Tailwind colours through `@theme inline`. Components use token classes such as `bg-card`, `text-muted-foreground` and `bg-chart-2`, and charts use `var(--chart-1)` and similar, so one set of values drives both themes. See "Design system" in [REFERENCE.md](REFERENCE.md#design-system).
 
 ## 9. Testing approach
 

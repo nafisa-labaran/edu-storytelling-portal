@@ -50,7 +50,7 @@ All of these were run against a production build (`npm run build` and `next star
 | Live narrative | `POST /api/narrative` with the sample statistics | HTTP 200. The narrative's figures matched the dashboard, it made no causal claims, and it included the caveat. Written by the fallback model `gemini-flash-lite-latest` while `gemini-3.8-flash` returned 503 "high demand". |
 | Busy handling | The same request while Gemini was overloaded | HTTP 503 with the friendly message after about 41 s. Details appeared only in the server log. |
 | Design: icon, theme script, tokens | `curl` of `/`, `/icon.svg` and the CSS | `<link rel="icon" href="/icon.svg…">`, `favicon.ico` 404, the theme script in `<head>`, the new tokens and the Plus Jakarta Sans font variable in the CSS |
-| Colour contrast | Computed WCAG ratios for the token pairs | All required pairs ≥ 4.5:1 in both themes, after two small token adjustments (see README, "Design system") |
+| Colour contrast | Computed WCAG ratios for the token pairs | All required pairs ≥ 4.5:1 in both themes, after two small token adjustments (see [REFERENCE.md](REFERENCE.md#design-system)) |
 
 ## 4. Manual browser checks (to be completed by the author)
 

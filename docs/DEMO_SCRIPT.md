@@ -4,7 +4,7 @@ This is a walkthrough of about 8 to 10 minutes, using the built-in fictional dat
 
 ## Before the demo
 
-1. `npm run dev`, then open `http://localhost:3000`. Use the light theme.
+1. `npm run dev`, then open `http://localhost:3000`, or use the live site at https://edu-storytelling-portal.vercel.app/ (AI Narratives there needs `GEMINI_API_KEY` set in Vercel). Use the light theme.
 2. For the AI step, `.env.local` must contain a working `GEMINI_API_KEY`. Gemini is sometimes busy. If so, show the friendly "busy" message and explain the retries and the fallback model.
 3. Keep `sample-results.csv` ready (Upload page → "Sample data") and a copy with two deliberate errors: an empty `class` and a score of 120 out of 100.
 
